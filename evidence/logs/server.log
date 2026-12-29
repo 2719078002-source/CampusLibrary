@@ -1,0 +1,86 @@
+[main] INFO ch.vorburger.mariadb4j.Util - Created directory: /tmp/campus-library-mariadb
+[main] INFO ch.vorburger.mariadb4j.Util - Created directory: /tmp/campus-library-mariadb/libs
+[main] INFO ch.vorburger.mariadb4j.Util - Created directory: /tmp/tmp/3307
+[main] INFO ch.vorburger.mariadb4j.Util - Created directory: /tmp/campus-library-mariadb-data
+[main] INFO ch.vorburger.mariadb4j.Util - Unpacked 92 files from classpath*:ch/vorburger/mariadb4j/mariadb-11.4.5/linux/** to /tmp/campus-library-mariadb
+[main] INFO ch.vorburger.mariadb4j.Util - chmod +x /tmp/campus-library-mariadb/bin/my_print_defaults (using java.io.File.setExecutable)
+[main] INFO ch.vorburger.mariadb4j.Util - chmod +x /tmp/campus-library-mariadb/scripts/mariadb-install-db (using java.io.File.setExecutable)
+[main] INFO ch.vorburger.mariadb4j.Util - chmod +x /tmp/campus-library-mariadb/bin/mariadbd (using java.io.File.setExecutable)
+[main] INFO ch.vorburger.mariadb4j.Util - chmod +x /tmp/campus-library-mariadb/bin/mariadb-dump (using java.io.File.setExecutable)
+[main] INFO ch.vorburger.mariadb4j.Util - chmod +x /tmp/campus-library-mariadb/bin/mariadb (using java.io.File.setExecutable)
+[main] INFO ch.vorburger.mariadb4j.DB - Installing a new embedded database to: /tmp/campus-library-mariadb
+[main] INFO ch.vorburger.exec.ManagedProcess - Starting Program [/tmp/campus-library-mariadb/scripts/mariadb-install-db, --datadir=/tmp/campus-library-mariadb-data, --basedir=/tmp/campus-library-mariadb, --no-defaults, --force, --skip-name-resolve] (in working directory /tmp/campus-library-mariadb)
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: Installing MariaDB/MySQL system tables in '/tmp/campus-library-mariadb-data' ...
+[main] INFO ch.vorburger.exec.ManagedProcess - Thread is now going to wait for this process to terminate itself: Program [/tmp/campus-library-mariadb/scripts/mariadb-install-db, --datadir=/tmp/campus-library-mariadb-data, --basedir=/tmp/campus-library-mariadb, --no-defaults, --force, --skip-name-resolve] (in working directory /tmp/campus-library-mariadb)
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: OK
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: To start mariadbd at boot time you have to copy
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: support-files/mariadb.service to the right place for your system
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: Two all-privilege accounts were created.
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: One is root@localhost, it has no password, but you need to
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: be system 'root' user to connect. Use, for example, sudo mysql
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: The second is kimi@localhost, it has no password either, but
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: you need to be the system 'kimi' user to connect.
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: After connecting you can set the password, if you would need to be
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: able to connect as any of these users with a password and without sudo
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: See the MariaDB Knowledgebase at https://mariadb.com/kb
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: You can start the MariaDB daemon with:
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: cd '/tmp/campus-library-mariadb' ; /tmp/campus-library-mariadb/bin/mariadbd-safe --datadir='/tmp/campus-library-mariadb-data'
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: You can test the MariaDB daemon with mariadb-test-run.pl
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: cd '/tmp/campus-library-mariadb/mariadb-test' ; perl mariadb-test-run.pl
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: Please report any problems at https://mariadb.org/jira
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: The latest information about MariaDB is available at https://mariadb.org/.
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: Consider joining MariaDB's strong and vibrant community:
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: https://mariadb.org/get-involved/
+[CommonsExecStreamPumper-pool-4-thread-1] INFO ch.vorburger.exec.ManagedProcess - mariadb-install-db: 
+[main] INFO ch.vorburger.exec.ManagedProcess - Program [/tmp/campus-library-mariadb/scripts/mariadb-install-db, --datadir=/tmp/campus-library-mariadb-data, --basedir=/tmp/campus-library-mariadb, --no-defaults, --force, --skip-name-resolve] (in working directory /tmp/campus-library-mariadb) just exited, with value 0
+[main] INFO ch.vorburger.mariadb4j.DB - Installation complete.
+[main] INFO ch.vorburger.mariadb4j.DB - Starting up the database...
+[main] INFO ch.vorburger.mariadb4j.DB - mysqld executable: /tmp/campus-library-mariadb/bin/mariadbd
+[main] INFO ch.vorburger.exec.ManagedProcess - Starting Program [/tmp/campus-library-mariadb/bin/mariadbd, --no-defaults, --console, --skip-grant-tables, --max_allowed_packet=64M, --basedir=/tmp/campus-library-mariadb, --datadir=/tmp/campus-library-mariadb-data, --tmpdir=/tmp/tmp/3307, --port=3307, --socket=/tmp/MariaDB4j.3307.sock, --character-set-server=utf8mb4, --collation-server=utf8mb4_unicode_ci] (in working directory /tmp/campus-library-mariadb)
+[main] INFO ch.vorburger.exec.ManagedProcess - Thread will wait for ": ready for connections." to appear in Console output of process Program [/tmp/campus-library-mariadb/bin/mariadbd, --no-defaults, --console, --skip-grant-tables, --max_allowed_packet=64M, --basedir=/tmp/campus-library-mariadb, --datadir=/tmp/campus-library-mariadb-data, --tmpdir=/tmp/tmp/3307, --port=3307, --socket=/tmp/MariaDB4j.3307.sock, --character-set-server=utf8mb4, --collation-server=utf8mb4_unicode_ci] (in working directory /tmp/campus-library-mariadb) for max. 30000ms
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Warning] Could not increase number of max_open_files to more than 4096 (request: 32184)
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Warning] Changed limits: max_open_files: 4096  max_connections: 151 (was 151)  table_cache: 1957 (was 2000)
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] Starting MariaDB 11.4.5-MariaDB source revision 0771110266ff5c04216af4bf1243c65f8c67ccf4 server_uid 0Zx5llhGVEUyPogl4igGbJyR/iE= as process 9763
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Number of transaction pools: 1
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Using Linux native AIO
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Initializing buffer pool, total size = 128.000MiB, chunk size = 2.000MiB
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Completed initialization of buffer pool
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: File system buffers for log disabled (block size=512 bytes)
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: End of log at LSN=46316
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Opened 3 undo tablespaces
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: log sequence number 46316; transaction id 14
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Loading buffer pool(s) from /tmp/campus-library-mariadb-data/ib_buffer_pool
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] Plugin 'FEEDBACK' is disabled.
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] Plugin 'wsrep-provider' is disabled.
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:27 0 [Note] InnoDB: Buffer pool(s) load completed at 261229  1:27:27
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:29 0 [Note] Server socket created on IP: '0.0.0.0'.
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:29 0 [Note] Server socket created on IP: '::'.
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: 2026-12-29  1:27:29 0 [Note] /tmp/campus-library-mariadb/bin/mariadbd: ready for connections.
+[CommonsExecStreamPumper-pool-8-thread-2] INFO ch.vorburger.exec.ManagedProcess - mariadbd: Version: '11.4.5-MariaDB'  socket: '/tmp/MariaDB4j.3307.sock'  port: 3307  MariaDB Server
+[main] INFO ch.vorburger.mariadb4j.DB - Database startup complete.
+[main] INFO ch.vorburger.mariadb4j.DB - Running a command: create database if not exists `campus_library`;
+[main] INFO ch.vorburger.exec.ManagedProcess - Starting Program [/tmp/campus-library-mariadb/bin/mariadb, --default-character-set=utf8, --socket=/tmp/MariaDB4j.3307.sock] (in working directory /tmp/campus-library-mariadb)
+[main] INFO ch.vorburger.exec.ManagedProcess - Thread is now going to wait for this process to terminate itself: Program [/tmp/campus-library-mariadb/bin/mariadb, --default-character-set=utf8, --socket=/tmp/MariaDB4j.3307.sock] (in working directory /tmp/campus-library-mariadb)
+[main] INFO ch.vorburger.exec.ManagedProcess - Program [/tmp/campus-library-mariadb/bin/mariadb, --default-character-set=utf8, --socket=/tmp/MariaDB4j.3307.sock] (in working directory /tmp/campus-library-mariadb) just exited, with value 0
+[main] INFO ch.vorburger.mariadb4j.DB - Successfully ran the command: create database if not exists `campus_library`;
+Database ready: jdbc:mysql://localhost:3307/campus_library
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.25; built: 2025-03-13T00:15:57.301Z; git: a2e9fae3ad8320f2a713d4fa29bba356a99d1295; jvm 17.0.20+8-1-deb12u1-Debian
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@43df23d3{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@45ca843{HTTP/1.1, (http/1.1)}{0.0.0.0:3000}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@4b8ee4de{STARTING}[11.0.25,sto=0] @5107ms
+Campus Library is available at http://localhost:3000

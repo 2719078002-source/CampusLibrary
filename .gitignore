@@ -1,0 +1,9 @@
+target/
+build/
+*.class
+*.jar
+.env
+.env.*
+node_modules/
+.DS_Store
+__pycache__/

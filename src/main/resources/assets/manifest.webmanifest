@@ -1,0 +1,13 @@
+{
+  "name": "Campus Library Borrowing System",
+  "short_name": "Campus Library",
+  "description": "Catalogue discovery, borrowing, returns and reservations.",
+  "start_url": "/login",
+  "display": "standalone",
+  "background_color": "#fdfaf6",
+  "theme_color": "#f2e297",
+  "icons": [
+    {"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
